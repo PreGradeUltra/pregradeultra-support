@@ -91,7 +91,7 @@ We may update this Privacy Policy from time to time. Changes will be reflected i
 
 If you have questions about this Privacy Policy, contact us at:
 
-**Email:** Mikesorgjr5@icloud.com
+**Email:** pregradeultrahelp@gmail.com
 
 ---
 
